@@ -39,6 +39,12 @@ export function Header() {
             About
           </Link>
           <Link
+            href="#salon"
+            className="text-sm transition-colors text-muted-foreground hover:text-foreground"
+          >
+            Salon
+          </Link>
+          <Link
             href="#speakers"
             className="text-sm transition-colors text-muted-foreground hover:text-foreground"
           >
@@ -61,12 +67,10 @@ export function Header() {
         {/* CTA */}
         <div className="hidden items-center gap-6 md:flex">
           <Link
-            href="https://events.ticketleap.com/tickets/tedxuiuc/tedxuiuc"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#salon"
             className="px-4 py-2 text-sm font-medium transition-all rounded-full bg-[#E62B1E] text-white hover:opacity-80"
           >
-            Get Tickets
+            Fall Salon
           </Link>
         </div>
 
@@ -93,6 +97,13 @@ export function Header() {
               About
             </Link>
             <Link
+              href="#salon"
+              className="text-lg text-foreground"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Salon
+            </Link>
+            <Link
               href="#speakers"
               className="text-lg text-foreground"
               onClick={() => setIsMenuOpen(false)}
@@ -114,13 +125,11 @@ export function Header() {
               Join
             </Link>
             <Link
-              href="https://events.ticketleap.com/tickets/tedxuiuc/tedxuiuc"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#salon"
               className="mt-4 bg-[#E62B1E] px-5 py-3 text-center text-sm font-medium text-white rounded-full"
               onClick={() => setIsMenuOpen(false)}
             >
-              Get Tickets
+              Fall Salon
             </Link>
           </nav>
         </div>

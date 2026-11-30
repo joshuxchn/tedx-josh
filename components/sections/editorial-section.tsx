@@ -3,6 +3,14 @@
 import { useRef, useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 
+const calendarUrl =
+  "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+  "&text=TEDx+Salon+%7C+TEDxUIUC" +
+  "&dates=20261205T120000/20261205T160000" +
+  "&ctz=America/Chicago" +
+  "&location=Illini+Union+Courtyard%2C+Urbana%2C+IL" +
+  "&details=Student+%26+faculty+speakers.+Hosted+by+TEDxUIUC.";
+
 const specs = [
   { label: "Speakers", value: "12+" },
   { label: "Attendees", value: "500+" },
@@ -53,21 +61,21 @@ export function EditorialSection() {
 
   return (
     <section id="tickets" className="bg-background">
-      {/* Tickets CTA Banner */}
+      {/* Salon CTA Banner */}
       <div className="px-6 py-20 md:px-12 md:py-28 lg:px-20 text-center">
         <h2 className="text-4xl md:text-5xl lg:text-6xl font-medium tracking-tight text-foreground mb-6">
-          Get Your Tickets
+          See You at the Salon
         </h2>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10">
-          Join us on April 18th at the Campus Instructional Facility for a day of inspiring talks, meaningful connections, and ideas worth spreading at the University of Illinois.
+          Join us Saturday, December 5th from 12 to 4 PM at the Illini Union Courtyard for an afternoon of talks from University of Illinois students and faculty.
         </p>
         <Link
-          href="https://events.ticketleap.com/tickets/tedxuiuc/tedxuiuc"
+          href={calendarUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center px-8 py-4 text-lg font-medium rounded-full bg-[#E62B1E] text-white hover:opacity-90 transition-opacity"
         >
-          Reserve Your Spot
+          Add to Calendar
           <svg className="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
           </svg>

@@ -2,55 +2,46 @@
 
 import Image from "next/image";
 
-const executiveBoard = [
-  { 
-    name: "Darby Elo", 
-    role: "President", 
-    major: "Political Science & Spanish",
-    bio: "Darby joined TEDx because she believes listening to others and engaging with new ideas helps us better understand the world around us.",
-    image: "/images/exec/darby.jpg" 
-  },
-  { 
-    name: "Claire Yung", 
-    role: "Director of Curation", 
-    major: "Psychology & Sociology",
-    bio: "She joined TEDx because she believes everyone has a story worth sharing and wanted to meet new people.",
-    image: "/images/exec/clairey.jpg" 
-  },
-  { 
-    name: "Michelle Park", 
-    role: "Director of Event Planning", 
-    major: "Media and Cinema Studies",
-    bio: "Michelle joined because she wanted to create opportunities for people to share their own stories and passions with the world!",
-    image: "/images/exec/michelle.jpg" 
-  },
-  { 
-    name: "Claire Skowron", 
-    role: "Director of Logistics", 
-    major: "Chemistry & Statistics",
-    bio: "Claire wanted to facilitate this great exchange of information between our world and our campus.",
-    image: "/images/exec/claires.jpg" 
-  },
-  { 
-    name: "Cale Workman", 
-    role: "Director of Membership", 
-    major: "Economics, CS Minor",
-    bio: "Cale joined TEDx to utilize and refine his professional communication skills!",
-    image: "/images/exec/cale.jpg" 
-  },
-  { 
-    name: "Mahek Dugar", 
-    role: "Director of Finance", 
-    major: "Finance & Data Science",
-    bio: "Mahek joined TEDxUIUC because she's always loved listening to people explain why they think the way they do.",
-    image: "/images/exec/mahek.jpg" 
-  },
-  { 
-    name: "Ella Ko", 
-    role: "Director of Marketing", 
+type Member = {
+  name: string;
+  major: string;
+  image: string;
+  role?: string;
+  bio?: string;
+};
+
+const executiveBoard: Member[] = [
+  {
+    name: "Ella Ko",
+    role: "Co-President",
     major: "Marketing & Information Systems",
-    bio: "Ella joined TEDxUIUC because she wanted to help bring different perspectives and ideas to the UIUC community.",
-    image: "/images/exec/ella.jpg" 
+    image: "/images/exec/ella.jpg",
+  },
+  {
+    name: "Michelle Park",
+    role: "Co-President",
+    major: "Media and Cinema Studies",
+    image: "/images/exec/michelle.jpg",
+  },
+  // TODO: Alliya Bains, Director of Curation, Molecular & Cellular Biology.
+  // Add once her photo arrives.
+  {
+    name: "Nancy Lee",
+    role: "Director of Marketing & Technology",
+    major: "Marketing",
+    image: "/images/exec/nancy.jpg",
+  },
+  {
+    name: "Salam Ibrahim",
+    role: "Director of Finance",
+    major: "Finance & Data Science",
+    image: "/images/exec/salam.jpg",
+  },
+  {
+    name: "Daniel Minkov",
+    role: "Director of Logistics & Production",
+    major: "Finance & Accounting",
+    image: "/images/exec/daniel.jpg",
   },
 ];
 
@@ -71,7 +62,7 @@ export function TestimonialsSection() {
         {/* Executive Board */}
         <div>
           <h3 className="text-sm uppercase tracking-widest text-muted-foreground text-center mb-12">Executive Board</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
             {executiveBoard.map((member, index) => (
               <div key={index} className="group">
                 <div className="relative aspect-[3/4] overflow-hidden rounded-xl mb-4">
@@ -83,9 +74,13 @@ export function TestimonialsSection() {
                   />
                 </div>
                 <h4 className="font-medium text-foreground text-lg">{member.name}</h4>
-                <p className="text-[#E62B1E] text-sm font-medium mb-2">{member.role}</p>
+                {member.role && (
+                  <p className="text-[#E62B1E] text-sm font-medium mb-2">{member.role}</p>
+                )}
                 <p className="text-xs text-muted-foreground mb-1">{member.major}</p>
-                <p className="text-sm text-muted-foreground leading-relaxed">{member.bio}</p>
+                {member.bio && (
+                  <p className="text-sm text-muted-foreground leading-relaxed">{member.bio}</p>
+                )}
               </div>
             ))}
           </div>
