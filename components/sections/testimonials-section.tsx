@@ -13,27 +13,33 @@ type Member = {
 const executiveBoard: Member[] = [
   {
     name: "Ella Ko",
+    role: "Co-President",
     major: "Marketing & Information Systems",
     image: "/images/exec/ella.jpg",
   },
   {
     name: "Michelle Park",
+    role: "Co-President",
     major: "Media and Cinema Studies",
     image: "/images/exec/michelle.jpg",
   },
-  // TODO: Alliya (Molecular & Cellular Biology) — add once her photo arrives.
+  // TODO: Alliya Bains, Director of Curation, Molecular & Cellular Biology.
+  // Add once her photo arrives.
   {
-    name: "Nancy",
+    name: "Nancy Lee",
+    role: "Director of Marketing & Technology",
     major: "Marketing",
     image: "/images/exec/nancy.jpg",
   },
   {
-    name: "Salam",
+    name: "Salam Ibrahim",
+    role: "Director of Finance",
     major: "Finance & Data Science",
     image: "/images/exec/salam.jpg",
   },
   {
-    name: "Daniel",
+    name: "Daniel Minkov",
+    role: "Director of Logistics & Production",
     major: "Finance & Accounting",
     image: "/images/exec/daniel.jpg",
   },
