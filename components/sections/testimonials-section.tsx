@@ -52,6 +52,8 @@ const executiveBoard = [
     bio: "Ella joined TEDxUIUC because she wanted to help bring different perspectives and ideas to the UIUC community.",
     image: "/images/exec/ella.jpg" 
   },
+  // TODO: three more exec headshots are in /images/exec/exec-photo-{1,2,3}.
+  // Add them here once names, roles, and majors are confirmed.
 ];
 
 export function TestimonialsSection() {

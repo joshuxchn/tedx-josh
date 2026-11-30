@@ -39,6 +39,12 @@ export function Header() {
             About
           </Link>
           <Link
+            href="#salon"
+            className="text-sm transition-colors text-muted-foreground hover:text-foreground"
+          >
+            Salon
+          </Link>
+          <Link
             href="#speakers"
             className="text-sm transition-colors text-muted-foreground hover:text-foreground"
           >
@@ -91,6 +97,13 @@ export function Header() {
               onClick={() => setIsMenuOpen(false)}
             >
               About
+            </Link>
+            <Link
+              href="#salon"
+              className="text-lg text-foreground"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Salon
             </Link>
             <Link
               href="#speakers"
